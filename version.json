@@ -1,7 +1,7 @@
 {
-  "versao": "0.22.0",
-  "alpha": "0.22",
-  "notas": "MATRIZ Alpha 0.22 - varredura completa: canal de atualizacao por variante, camada do usuario preservada, fonte travada recusada, trial monotonico. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_Alpha_0.22_instalador.zxp",
-  "sha256": "2e9e750e99f3d2ce0fcc6d98dad21b5919ae425dc0d8e638f0d1d46238702056"
+  "versao": "0.23.0",
+  "alpha": "0.23",
+  "notas": "MATRIZ Alpha 0.23 - onboarding completo na primeira execucao: tour interativo da fonte a grade, pulavel, nao repete. After Effects em portugues e ingles (matchName).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_Alpha_0.23_instalador.zxp",
+  "sha256": "7c6e78a7aad5c8010357b69ae53ef546196a5dc49c375e1904472cf108ea5809"
 }

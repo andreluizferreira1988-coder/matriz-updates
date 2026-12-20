@@ -1,7 +1,7 @@
 {
-  "versao": "0.22.0",
-  "alpha": "0.22",
-  "notas": "MATRIZ TESTE Alpha 0.22 - varredura completa: canal de atualizacao por variante, camada do usuario preservada, fonte travada recusada, trial monotonico. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_TESTE_Alpha_0.22_instalador.zxp",
-  "sha256": "1b595446365ce2a7d835a3f7856fb309d73a6ca2f2fb1862165bfd7423c9d4b4"
+  "versao": "0.23.0",
+  "alpha": "0.23",
+  "notas": "MATRIZ TESTE Alpha 0.23 - onboarding completo na primeira execucao: tour interativo da fonte a grade, pulavel, nao repete. After Effects em portugues e ingles (matchName).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_TESTE_Alpha_0.23_instalador.zxp",
+  "sha256": "e3c9247ae2a5a99ec5e7d3200025859b86a1383a092f245a87d910b9be69e26f"
 }
