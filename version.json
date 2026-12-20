@@ -1,6 +1,7 @@
 {
-  "versao": "0.17.0",
-  "alpha": "0.17",
-  "notas": "MATRIZ Alpha 0.17 - funciona no After Effects em portugues e ingles (matchName), aba lateral de atualizacoes, presets e design do pack.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_Alpha_0.17_instalador.zxp"
+  "versao": "0.21.0",
+  "alpha": "0.21",
+  "notas": "MATRIZ Alpha 0.21 - redesign moderno minimalista, previa da grade como heroi; correcoes de alinhamento e expressao da 0.20. After Effects em portugues e ingles (matchName).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_Alpha_0.21_instalador.zxp",
+  "sha256": "b7240e4a7b8c3e77fb975953be20de3b3bb0930670d18b5156afd33be513a8f8"
 }
