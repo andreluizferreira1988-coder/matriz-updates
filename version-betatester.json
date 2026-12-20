@@ -1,7 +1,7 @@
 {
-  "versao": "0.21.0",
-  "alpha": "0.21",
-  "notas": "MATRIZ BETATESTER Alpha 0.21 - redesign moderno minimalista, previa da grade como heroi; correcoes de alinhamento e expressao da 0.20. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_BETATESTER_Alpha_0.21_instalador.zxp",
-  "sha256": "55b926d71903cda54aeb2b34879f99279d9028d2485ac41cacc31defa28f2936"
+  "versao": "0.22.0",
+  "alpha": "0.22",
+  "notas": "MATRIZ BETATESTER Alpha 0.22 - varredura completa: canal de atualizacao por variante, camada do usuario preservada, fonte travada recusada, trial monotonico. After Effects em portugues e ingles (matchName).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_BETATESTER_Alpha_0.22_instalador.zxp",
+  "sha256": "421bfaf572f537923b9cbe126335f45155742129e4528ea1b4e5c1b1772f2ed9"
 }
