@@ -1,7 +1,7 @@
 {
-  "versao": "0.25.0",
-  "alpha": "0.25",
-  "notas": "PixelMatrix BETATESTER Alpha 0.25 - tema grafite + verde-limao aprovado (fundo, superficies, degrade e botoes da linha Pixel). So visual: funcoes, onboarding e variantes iguais, instalacao existente atualiza por cima. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.25_instalador.zxp",
-  "sha256": "b9e12e5ed176c2c083aca289c1d810a33232399e9186491519d70941b506cf2d"
+  "versao": "0.26.0",
+  "alpha": "0.26",
+  "notas": "PixelMatrix BETATESTER Alpha 0.26 - mega revisao: fonte movida/girada gera grade reta sem aviso amarelo; atualizacao a prova de falha (estados, SHA, CRC, backup, rollback, sucesso so com versao conferida no disco); variantes sem converter, PT/EN matchName.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.26_instalador.zxp",
+  "sha256": "a3ef6333074aee2403b186deb670f8a2c3f5c11664c3428ef68c6db55bd9f385"
 }
