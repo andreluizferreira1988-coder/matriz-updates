@@ -1,7 +1,7 @@
 {
-  "versao": "0.23.0",
-  "alpha": "0.23",
-  "notas": "MATRIZ Alpha 0.23 - onboarding completo na primeira execucao: tour interativo da fonte a grade, pulavel, nao repete. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_Alpha_0.23_instalador.zxp",
-  "sha256": "7c6e78a7aad5c8010357b69ae53ef546196a5dc49c375e1904472cf108ea5809"
+  "versao": "0.25.0",
+  "alpha": "0.25",
+  "notas": "PixelMatrix Alpha 0.25 - tema grafite + verde-limao aprovado (fundo, superficies, degrade e botoes da linha Pixel). So visual: funcoes, onboarding e variantes iguais, instalacao existente atualiza por cima. After Effects em portugues e ingles (matchName).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.25_instalador.zxp",
+  "sha256": "0a2d3967b911569c3db6fbf55ee88278953b8d2b443e07bf7cc6e5c71a51baea"
 }

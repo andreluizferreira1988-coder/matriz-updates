@@ -1,7 +1,7 @@
 {
-  "versao": "0.23.0",
-  "alpha": "0.23",
-  "notas": "MATRIZ BETATESTER Alpha 0.23 - onboarding completo na primeira execucao: tour interativo da fonte a grade, pulavel, nao repete. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/MATRIZ_BETATESTER_Alpha_0.23_instalador.zxp",
-  "sha256": "3b175ba6779f861c9a3fe457adadbbb45f8f4ff8c9fe1a359753643e8459f588"
+  "versao": "0.25.0",
+  "alpha": "0.25",
+  "notas": "PixelMatrix BETATESTER Alpha 0.25 - tema grafite + verde-limao aprovado (fundo, superficies, degrade e botoes da linha Pixel). So visual: funcoes, onboarding e variantes iguais, instalacao existente atualiza por cima. After Effects em portugues e ingles (matchName).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.25_instalador.zxp",
+  "sha256": "b9e12e5ed176c2c083aca289c1d810a33232399e9186491519d70941b506cf2d"
 }
