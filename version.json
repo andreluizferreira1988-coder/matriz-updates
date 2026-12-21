@@ -1,7 +1,7 @@
 {
-  "versao": "0.25.0",
-  "alpha": "0.25",
-  "notas": "PixelMatrix Alpha 0.25 - tema grafite + verde-limao aprovado (fundo, superficies, degrade e botoes da linha Pixel). So visual: funcoes, onboarding e variantes iguais, instalacao existente atualiza por cima. After Effects em portugues e ingles (matchName).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.25_instalador.zxp",
-  "sha256": "0a2d3967b911569c3db6fbf55ee88278953b8d2b443e07bf7cc6e5c71a51baea"
+  "versao": "0.26.0",
+  "alpha": "0.26",
+  "notas": "PixelMatrix Alpha 0.26 - mega revisao: fonte movida/girada gera grade reta sem aviso amarelo; atualizacao a prova de falha (estados, SHA, CRC, backup, rollback, sucesso so com versao conferida no disco); variantes sem converter, PT/EN matchName.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.26_instalador.zxp",
+  "sha256": "d2338f095178931287b57f0002b01bb302fe75f3fa0ff4ee47ccec2795aeb88a"
 }
