@@ -1,7 +1,7 @@
 {
-  "versao": "0.26.0",
-  "alpha": "0.26",
-  "notas": "PixelMatrix BETATESTER Alpha 0.26 - mega revisao: fonte movida/girada gera grade reta sem aviso amarelo; atualizacao a prova de falha (estados, SHA, CRC, backup, rollback, sucesso so com versao conferida no disco); variantes sem converter, PT/EN matchName.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.26_instalador.zxp",
-  "sha256": "a3ef6333074aee2403b186deb670f8a2c3f5c11664c3428ef68c6db55bd9f385"
+  "versao": "0.29.0",
+  "alpha": "0.29",
+  "notas": "PixelMatrix BETATESTER Alpha 0.29 - correcao da expressao de escala das letras, onboarding PT/EN, atualizacao sem converter variante.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.29_instalador.zxp",
+  "sha256": "3d2adf4db0e08a34e3f4e1545275f7f72ac22c4dc11707b9a5fbbbf1a742a74e"
 }

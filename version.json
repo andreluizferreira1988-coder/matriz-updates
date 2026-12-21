@@ -1,7 +1,7 @@
 {
-  "versao": "0.26.0",
-  "alpha": "0.26",
-  "notas": "PixelMatrix Alpha 0.26 - mega revisao: fonte movida/girada gera grade reta sem aviso amarelo; atualizacao a prova de falha (estados, SHA, CRC, backup, rollback, sucesso so com versao conferida no disco); variantes sem converter, PT/EN matchName.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.26_instalador.zxp",
-  "sha256": "d2338f095178931287b57f0002b01bb302fe75f3fa0ff4ee47ccec2795aeb88a"
+  "versao": "0.29.0",
+  "alpha": "0.29",
+  "notas": "PixelMatrix OFICIAL Alpha 0.29 - correcao da expressao de escala das letras, onboarding PT/EN, atualizacao sem converter variante.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.29_instalador.zxp",
+  "sha256": "716b6c87881db4a0d3322e0463e9915798e224559d3b2da143915993c755f462"
 }
