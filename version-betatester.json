@@ -1,7 +1,7 @@
 {
-  "versao": "0.29.0",
-  "alpha": "0.29",
-  "notas": "PixelMatrix BETATESTER Alpha 0.29 - correcao da expressao de escala das letras, onboarding PT/EN, atualizacao sem converter variante.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.29_instalador.zxp",
-  "sha256": "3d2adf4db0e08a34e3f4e1545275f7f72ac22c4dc11707b9a5fbbbf1a742a74e"
+  "versao": "0.30.0",
+  "alpha": "0.30",
+  "notas": "PixelMatrix Alpha 0.30 - correcoes do Gemini com triagem: grade mais leve (extra 1,25), glitch barato, parametros por matchName (cor do Fill certa, branco de verdade), storage por variante, atualizador redirect resolvido, previa leve. PT/EN, variantes sem converter.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.30_instalador.zxp",
+  "sha256": "729ba6dbea35975b8f4f1d528179f256b76968b77ee9dd1de65166c65dd786a6"
 }

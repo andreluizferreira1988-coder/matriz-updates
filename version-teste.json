@@ -1,7 +1,7 @@
 {
-  "versao": "0.29.0",
-  "alpha": "0.29",
-  "notas": "PixelMatrix TESTE Alpha 0.29 - correcao da expressao de escala das letras, onboarding PT/EN, atualizacao sem converter variante.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.29_instalador.zxp",
-  "sha256": "4e7360aa380345e4184faf124e1efa44c54220393bc5383729c2af7970be8a91"
+  "versao": "0.30.0",
+  "alpha": "0.30",
+  "notas": "PixelMatrix Alpha 0.30 - correcoes do Gemini com triagem: grade mais leve (extra 1,25), glitch barato, parametros por matchName (cor do Fill certa, branco de verdade), storage por variante, atualizador redirect resolvido, previa leve. PT/EN, variantes sem converter.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.30_instalador.zxp",
+  "sha256": "8511f6f9e47fb9483d6e6724b38ba21cad924723761cb373ec4c0d92c829ab2a"
 }
