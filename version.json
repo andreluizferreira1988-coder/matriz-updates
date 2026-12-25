@@ -1,7 +1,7 @@
 {
-  "versao": "0.32.0",
-  "alpha": "0.32",
-  "notas": "PixelMatrix Alpha 0.32 - revisao cruzada: contato via cep.util, prazo total de download, copia EXDEV conferida arquivo a arquivo, apagar recursivo sem rmSync, aviso de reiniciar com validade. So After Effects, PT/EN, variantes sem converter; prova no After do Andre.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.32_instalador.zxp",
-  "sha256": "4bfaaaccce8a3aafc4bc5286b666cc4b71a4671f4b6de97bcc6bdf898a60b7a0"
+  "versao": "0.34.0",
+  "alpha": "0.34",
+  "notas": "PixelMatrix Alpha 0.34 - agilidade (cache de previa/miniaturas/resultado, fila com progresso por etapa/pausar/continuar/cancelar, halftone em fatias), diagnostico causa+conserto copiavel, autoteste na primeira abertura, recuperacao de estado corrompido, rollback conferido no host, registro de erros opt-in. So After Effects, PT/EN, variantes sem converter; prova no After do Andre.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.34_instalador.zxp",
+  "sha256": "148154d42f89083571e157a61400270bf1ea88539a495fb185166c41d2ba1aa7"
 }
