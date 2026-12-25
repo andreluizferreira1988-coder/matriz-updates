@@ -1,7 +1,7 @@
 {
-  "versao": "0.30.0",
-  "alpha": "0.30",
-  "notas": "PixelMatrix Alpha 0.30 - correcoes do Gemini com triagem: grade mais leve (extra 1,25), glitch barato, parametros por matchName (cor do Fill certa, branco de verdade), storage por variante, atualizador redirect resolvido, previa leve. PT/EN, variantes sem converter.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.30_instalador.zxp",
-  "sha256": "8511f6f9e47fb9483d6e6724b38ba21cad924723761cb373ec4c0d92c829ab2a"
+  "versao": "0.32.0",
+  "alpha": "0.32",
+  "notas": "PixelMatrix Alpha 0.32 - revisao cruzada: contato via cep.util, prazo total de download, copia EXDEV conferida arquivo a arquivo, apagar recursivo sem rmSync, aviso de reiniciar com validade. So After Effects, PT/EN, variantes sem converter; prova no After do Andre.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.32_instalador.zxp",
+  "sha256": "6838fb8d8a859c2b1c81d7fee1f181865b3f8da1d156179ed0590c48d19f001d"
 }
