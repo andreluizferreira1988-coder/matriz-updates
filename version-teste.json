@@ -1,7 +1,7 @@
 {
-  "versao": "0.34.0",
-  "alpha": "0.34",
-  "notas": "PixelMatrix Alpha 0.34 - agilidade (cache de previa/miniaturas/resultado, fila com progresso por etapa/pausar/continuar/cancelar, halftone em fatias), diagnostico causa+conserto copiavel, autoteste na primeira abertura, recuperacao de estado corrompido, rollback conferido no host, registro de erros opt-in. So After Effects, PT/EN, variantes sem converter; prova no After do Andre.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.34_instalador.zxp",
-  "sha256": "151d43c67cc29e848399845145fa5026351009b35f6a46d6224f82ddf779ab27"
+  "versao": "0.35.0",
+  "alpha": "0.35",
+  "notas": "PixelMatrix Alpha 0.35 - correcoes da bateria Jest fora do host (111 testes): sucesso falso fechado (grade NaN, 0 faixa nao vira 4, ok sem numeros nao vira Pronto), fila de diagnostico opt-in sem perder payload e sem vazar nome/caminho/e-mail, estado corrompido e booleanos false nao ligam ao contrario, atualizador recusando ZIP com traversal/duplicado/.debug e manifesto divergente ja na extracao, host conferindo nome/expressao/controle na leitura de volta. So After Effects, PT/EN, variantes sem converter; prova no After do Andre pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.35_instalador.zxp",
+  "sha256": "c05c656d74f68ca1d13dfa2c928a5a2ac1bf32e8f0359aa3c1a9f58d04f8bfba"
 }
