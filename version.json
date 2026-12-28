@@ -1,7 +1,1 @@
-{
-  "versao": "0.37.0",
-  "alpha": "0.37",
-  "notas": "PixelMatrix Alpha 0.37 - auditoria skills novas: importar presets nao perde validos por invalido no arquivo (ignorados nomeados, teto 500 parcial nomeado); canal local na mesma versao do pacote conferido no gate. Motor/tela/variantes iguais aos da 0.36. So After Effects, PT/EN; prova no After do Andre pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.37_instalador.zxp",
-  "sha256": "37dda05c7ae8901c5b0541376c797b6158fc7366a3714fb054568fde457a5019"
-}
+{"versao": "0.38.0", "alpha": "0.38", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.38_painel.zip", "sha256": "849032c901966fa99b563e8fade48ad6f25326913d20fe8a5175561948616f00", "tamanho": 382127, "notas": "Teste real no After: lista de fontes relida da comp ativa (poll/foco/antes de Gerar e Limpar), camada selecionada pre-escolhida, motivo de cada camada que nao pode ser fonte na tela, Limpar nao fica preso atras de Gerar falhado; atualizacao direto dentro do plugin pelo zip do painel (SHA-256 + tamanho, backup/rollback, reiniciar). Ver changelog no painel."}
