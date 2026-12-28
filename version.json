@@ -1,1 +1,8 @@
-{"versao": "0.38.0", "alpha": "0.38", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.38_painel.zip", "sha256": "849032c901966fa99b563e8fade48ad6f25326913d20fe8a5175561948616f00", "tamanho": 382127, "notas": "Teste real no After: lista de fontes relida da comp ativa (poll/foco/antes de Gerar e Limpar), camada selecionada pre-escolhida, motivo de cada camada que nao pode ser fonte na tela, Limpar nao fica preso atras de Gerar falhado; atualizacao direto dentro do plugin pelo zip do painel (SHA-256 + tamanho, backup/rollback, reiniciar). Ver changelog no painel."}
+{
+  "versao": "0.40.0",
+  "alpha": "0.40",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.40_painel.zip",
+  "sha256": "257f18996319200f8caba2d7bea9cd89e9f1a813f939292d98fd6eea88cb0732",
+  "tamanho": 485519,
+  "notas": "Alpha 0.40: UI/UX reformulada, onboarding igual em 3 passos, fonte Inter embutida, icones animados, painel estreito corrigido, expressoes com travas e leitura de volta. Atualizacao direta por zip de painel. Prova no After do Andre pendente."
+}
