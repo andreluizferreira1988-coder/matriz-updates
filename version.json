@@ -1,7 +1,7 @@
 {
-  "versao": "0.36.0",
-  "alpha": "0.36",
-  "notas": "PixelMatrix Alpha 0.36 - reempacote coerente das correcoes da 0.35 (bateria Jest fora do host, 111 testes, + revisao rapida: booleanos false em todos os campos do estado, teto unico de 500 presets sem apagar a lista, pacote conferido byte a byte contra a fonte no gate): sem mudanca funcional nova alem da versao - sucesso falso fechado (grade NaN, 0 faixa nao vira 4, ok sem numeros nao vira Pronto), fila de diagnostico opt-in sem perder payload e sem vazar nome/caminho/e-mail, estado corrompido nao derruba o painel, atualizador recusando ZIP com traversal/duplicado/.debug e manifesto divergente ja na extracao, host conferindo nome/expressao/controle na leitura de volta. So After Effects, PT/EN, variantes sem converter; prova no After do Andre pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.36_instalador.zxp",
-  "sha256": "e11558e1ac0e15945ab78e84b11f8666f9699655171e02156850b3e575af193e"
+  "versao": "0.37.0",
+  "alpha": "0.37",
+  "notas": "PixelMatrix Alpha 0.37 - auditoria skills novas: importar presets nao perde validos por invalido no arquivo (ignorados nomeados, teto 500 parcial nomeado); canal local na mesma versao do pacote conferido no gate. Motor/tela/variantes iguais aos da 0.36. So After Effects, PT/EN; prova no After do Andre pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.37_instalador.zxp",
+  "sha256": "37dda05c7ae8901c5b0541376c797b6158fc7366a3714fb054568fde457a5019"
 }
