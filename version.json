@@ -1,8 +1,8 @@
 {
-  "versao": "0.40.0",
-  "alpha": "0.40",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.40_painel.zip",
-  "sha256": "257f18996319200f8caba2d7bea9cd89e9f1a813f939292d98fd6eea88cb0732",
-  "tamanho": 485519,
-  "notas": "Alpha 0.40: UI/UX reformulada, onboarding igual em 3 passos, fonte Inter embutida, icones animados, painel estreito corrigido, expressoes com travas e leitura de volta. Atualizacao direta por zip de painel. Prova no After do Andre pendente."
+  "versao": "0.41.0",
+  "alpha": "0.41",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_Alpha_0.41_painel.zip",
+  "sha256": "e9198f9e36348a7c60aee575a2f9587bd137d4891415b33c8e317afb7a419912",
+  "tamanho": 488171,
+  "notas": "Aviso de atualizacao uma vez so: mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete. Motor/tela iguais aos da 0.40. Ver changelog."
 }

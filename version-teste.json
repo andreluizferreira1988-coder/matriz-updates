@@ -1,1 +1,8 @@
-{"versao": "0.38.0", "alpha": "0.38", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.38_painel.zip", "sha256": "7a9ccf695320f436e338ea175d234d25c9ca2cf4367fffbfa8304a7409e535ca", "tamanho": 382231, "notas": "Teste real no After: lista de fontes relida da comp ativa (poll/foco/antes de Gerar e Limpar), camada selecionada pre-escolhida, motivo de cada camada que nao pode ser fonte na tela, Limpar nao fica preso atras de Gerar falhado; atualizacao direto dentro do plugin pelo zip do painel (SHA-256 + tamanho, backup/rollback, reiniciar). Ver changelog no painel."}
+{
+  "versao": "0.41.0",
+  "alpha": "0.41",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_TESTE_Alpha_0.41_painel.zip",
+  "sha256": "88e7cdc8e6f2b5b308a45d6189fd01e4bfe0242f133ab2ce10dc9864b312cc7d",
+  "tamanho": 488293,
+  "notas": "Aviso de atualizacao uma vez so: mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete. Motor/tela iguais aos da 0.40. Ver changelog."
+}
