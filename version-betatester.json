@@ -1,8 +1,1 @@
-{
-  "versao": "0.41.0",
-  "alpha": "0.41",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.41_painel.zip",
-  "sha256": "8731f9c08d70a53975d0f01845d41ae29f18f1b943247267f90ca392936d2e89",
-  "tamanho": 490858,
-  "notas": "Aviso de atualizacao uma vez so: mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete. Motor/tela iguais aos da 0.40. Ver changelog."
-}
+{"versao": "0.46.0", "alpha": "0.46", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/matriz-updates/main/PixelMatrix_BETATESTER_Alpha_0.46_painel.zip", "sha256": "6b7cac1f9fe2848b3a4cf75e533a524038349c3d0dc289ced3e05348808b53ed", "tamanho": 522009, "notas": "Plano Gemini triado: Gerar destrava pos-timeout, Atualizar clicavel, EvalScript nomeado, presets resetam, verificacao leve. Ver changelog."}
